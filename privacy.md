@@ -66,9 +66,7 @@ Premium subscriptions are processed through the applicable app store. Subscripti
 
 8. Age Requirements
 
-CoupleQuest is intended for individuals aged 16 and older. Individuals under 18 must obtain permission from a parent or legal guardian where required by applicable law.
-
-We do not knowingly collect personal information from individuals under 16. If we discover that an individual under 16 has created an account, we will take appropriate steps to remove their account and personal information.
+CoupleQuest is intended for individuals aged 18 and older.
 
 9. Your Privacy Rights
 
