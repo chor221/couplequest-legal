@@ -8,7 +8,7 @@ By creating an account or using CoupleQuest, you agree to these Terms of Use and
 
 ## 2. Eligibility
 
-You must be at least 16 years old to use CoupleQuest. Users under 18 must obtain permission from a parent or legal guardian where required by applicable law.
+You must be at least 18 years old to create an account or use CoupleQuest. By using the application, you confirm that you meet this age requirement.
 
 ## 3. User Accounts
 
