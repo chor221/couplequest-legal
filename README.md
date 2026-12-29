@@ -1,2 +1,2 @@
 # couplequest-legal
-fficial privacy policy and terms of use for CoupleQuest.
+official privacy policy and terms of use for CoupleQuest.
